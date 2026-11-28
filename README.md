@@ -13,7 +13,7 @@ night.
 
 | Folder | What it holds |
 |---|---|
-| [`zeta.inspiredk.org/`](zeta.inspiredk.org/) | `get-to-know-a-dataset.ipynb`: a first look at the dataset. How it is organized, its file formats, loading a layer, a picture, one answered question, and one open question. |
+| [`zeta-inspiredk-org/`](zeta-inspiredk-org/) | `get-to-know-a-dataset.ipynb`: a first look at the dataset. How it is organized, its file formats, loading a layer, a picture, one answered question, and one open question. |
 
 ## License
 
